@@ -1,40 +1,27 @@
 <!doctype html>
 <html lang="en">
     <head>
-        <title>Ewan Green</title>
         <link rel="icon" href="data:;base64,iVBORw0KGgo=" />
         <meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
         <meta charset="utf-8" />
-        <meta property="og:url" content="https://ewan.green/" />
-        <meta name="twitter:url" content="https://ewan.green/" />
-        <meta property="og:title" content="Ewan Green" />
-        <meta name="twitter:title" content="Ewan Green" />
-        <link rel="stylesheet" href="style.css" />
-        <link rel="icon" href="resource/favicon.png" type="image/png" />
+        <link rel="stylesheet" href="/style.css" />
+        <link rel="icon" href="/resource/favicon.png" type="image/png" />
+        <script type="module" src="/components/site-header.js"></script>
+        <script type="module">
+            import { setPageMeta } from "/components/page-meta.js";
+
+            setPageMeta({
+                url: "/",
+                title: "Ewan Green",
+                description:
+                    "Software developer in the Denver metro area, focused on systems languages, native software, and open source.",
+            });
+        </script>
     </head>
     <body>
         <content>
-            <header>
-                <div class="title">
-                    <h2>Ewan Green&ThickSpace;</h2>
-                    <p>
-                        (<small>IPA:</small>
-                        <a class="ipa" href="https://www.leskoff.com/s01763-0"
-                            >/jˈuɪn/</a
-                        >; <small>he/him; July 2005</small>)
-                    </p>
-                </div>
-                <div class="links">
-                    <a href="https://github.com/ewancg">GitHub</a>
-                </div>
-            </header>
-            <header>
-                <div class="links">
-                    <a href="https://ewan.green">Links</a>
-                    <a href="https://ewan.green/about-me">About me</a>
-                </div>
-            </header>
+            <site-header></site-header>
             <p>
                 I'm a software developer born & based in the Denver metropolitan
                 area, mainly concerned with systems languages, native software,
@@ -43,85 +30,17 @@
                 like C++ and Rust for specialized tasks, using various shell
                 scripts and Nix for infrastructure related tasks.
             </p>
-            <hr/>
+            <hr>
             <p>
-                I used to code under the assumption that it's more important to
-                have the task done before it's required than it is to have it as
-                fast as possible on request. I still believe this is generally
-                true, and that there is a finite amount of work to be done in a
-                system free from chaos. The most perceived gain comes from the
-                opportunity where time can be saved only by changing the order
-                where empirics show there is a drawback. When thinking from an
-                absolute engineering perspective, I often lean on principles of
-                extreme compile-time evaluation, strict data-driven development,
-                and high-friction frameworks/pipelines built around unwavering
-                principles providing sound constants for the calculus of the app.
-            </p><p>
-                If there is one thing I have learned that has had the biggest
-                impact on my practice, it's that all of that can be true in a
-                "perfect scenario", but it's naive to think so soundly about 99%
-                of Earthly codebases. There's often no budget and no empirics to
-                justify thinking in the most fundamental extreme, and no proof
-                that there's a benefit from my perfectionism.
-            </p><p>
-                Working at Discovery showed me that I was able to balance current
-                demands with those that get you closer to a "perfect system";
-                after 5+ years chasing that system in open-source work, the real
-                job experience is where I found myself outside of the box the most,
-                conforming to the short-term & high-impact goals, learning new tech
-                and methods on the fly (K8s, Agile, MSA, SaaS), and learning to
-                work a full-time work week in a bedroom essentially overnight. My
-                OSS experience only gave me experience doing systems languages,
-                CLI and native desktop apps, and unusual or specialized networking.
-            </p><p>
-                Today, the chance to write code for good reason is rare, and
-                putting myself in the mindset yields less and less with the
-                continued improvement of LLM tooling. I find myself making more
-                broad engineering decisions more naturally with preference to the
-                most important of the current constraints, partly because there
-                is the luxury to avoid the self-imposed tunnel-vision, and the
-                luxury naturally gives more opportunity to sharpen the skills
-                which yield more results per hour. I can see to it there is no
-                ambiguity with the most important questions, I can ensure the
-                most important things are tested, and I can ensure the MVPs are
-                ready in the order they need to be.
-            </p><p>
-                Regardless of the implications, the agent is excellent at acting with
-                pre-defined principle and raising issues above a certain level of
-                friction when instructed to, so I can take the time to weigh instead.
-                The difference, or way the  compromise between these principles
-                manifests is visible in the code, but it shrinks every day.
-            </p><p>
-                If that sounds like the level of versatility you need from a
-                programmer/software engineer, I would love to try and find the right
-                solution for your situation, Earthly or not. Please email ewancg@proton.me.
+                The links in the site header may not speak for themselves.
+                <ul>
+                    <li><a href="/about-me">About Me</a> contains some details about me and broad sentiments about software design philosophy.</li>
+                    <li><a href="/auth">Account</a> provides common authentication for the blog, code forge and CI/CD dashboard. Account services are not available without the backend server.</li>
+                    <li><a href="/blog">Blog</a> was conjured up during the site overhaul of November 2026. It depends on persistent storage so the blog is read-only when the server is down.</li>
+                    <li><a href="/blog">Code</a> is a code forge hosted on my home network which may be down at any given time (the server's power state is dynamic and dependent on requirements of my devices only).</li>
+                    <li><a href="/blog">Builds</a> is a CI/CD dashboard hooked up to the code forge hosted on the same server and subject to the same downtime.</li>
+                </ul>
             </p>
-            <!--p>
-                <mark>I am currently looking for work.</mark>
-                I have proven experience developing desktop applications (as a
-                hobbyist) and web backends for company internal use (as a
-                contractor). My experience would make me a great candidate for
-                the following types of opportunity:
-            </p>
-            <ul>
-                <li>Desktop applications</li>
-                <li>Embedded software</li>
-                <li>
-                    Web development
-                    <i><small>(backend, frontend, UI/UX, CD)</small></i>
-                </li>
-                <li>
-                    Ad-hoc tools/utilities
-                    <i><small>(CLI tools, serverless APIs, etc.)</small></i>
-                </li>
-            </ul>
-            <p>
-                If you are in need of a knowledgeable junior software developer
-                on a contract or employment basis, you can reach me
-                via. email at <mark>ewancg [at] proton [dot] me</mark>. I am
-                open to onsite/hybrid opportunities in the Denver metro area and
-                all remote ones. My résumé can be provided upon request.
-                </p-->
         </content>
     </body>
 </html>

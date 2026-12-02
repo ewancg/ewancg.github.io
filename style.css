@@ -93,3 +93,11 @@ a:hover {
     color: #568b55;
     opacity: 50%;
 }
+
+header.nav a {
+    text-decoration: none;
+}
+
+header.nav a[aria-current="page"] {
+    text-decoration: underline;
+}
