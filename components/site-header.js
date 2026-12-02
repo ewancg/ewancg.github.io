@@ -51,7 +51,7 @@ template.innerHTML = `
           &ThickSpace;•&ThickSpace;
           <a href="https://blog.ewan.green">Blog</a>
           &ThickSpace;•&ThickSpace;
-          <a href="https://blog.ewan.green">Code</a>
+          <a href="https://code.ewan.green">Code</a>
           &ThickSpace;•&ThickSpace;
           <a href="https://build.ewan.green">Builds</a>
       </div>
