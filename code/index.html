@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <link rel="icon" href="data:;base64,iVBORw0KGgo=" />
+        <meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <link rel="stylesheet" href="/style.css" />
+        <link rel="icon" href="/resource/favicon.png" type="image/png" />
+        <script type="module" src="/components/site-header.js"></script>
+        <script type="module">
+            import { setPageMeta } from "/components/page-meta.js";
+
+            setPageMeta({
+                url: "/code",
+                title: "Code",
+                description:
+                    "Ewan Green - Code",
+            });
+        </script>
+    </head>
+    <body>
+        <content>
+            <site-header></site-header>
+            <p>
+                Most of my code is on GitHub but I run personal facilities on my homelab when it is powered on (not usually).<br>
+                <ul>
+                    <li><a href="https://build.ewan.green">build.ewan.green</a> is a code forge hosted on my home network which may be down at any given time (the server's power state is dynamic and dependent on requirements of my devices only).<br></li>
+                    <li><a href="https://code.ewan.green">code.ewan.green</a> is a CI/CD dashboard hooked up to the code forge hosted on the same server and subject to the same downtime.<br></li>
+                </ul>
+            </p>
+        </content>
+    </body>
+</html>

@@ -49,11 +49,9 @@ template.innerHTML = `
           &ThickSpace;•&ThickSpace;
           <a href="/auth">Account</a>
           &ThickSpace;•&ThickSpace;
-          <a href="https://blog.ewan.green">Blog</a>
+          <a href="/blog">Blog</a>
           &ThickSpace;•&ThickSpace;
-          <a href="https://code.ewan.green">Code</a>
-          &ThickSpace;•&ThickSpace;
-          <a href="https://build.ewan.green">Builds</a>
+          <a href="/code">Code</a>
       </div>
     </header>
 `;
